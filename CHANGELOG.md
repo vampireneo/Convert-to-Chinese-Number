@@ -1,5 +1,16 @@
 # convert-to-chinese-number
 
+## 1.1.6
+
+### Patch Changes
+
+- [#68](https://github.com/vampireneo/Convert-to-Chinese-Number/pull/68) [`b442662`](https://github.com/vampireneo/Convert-to-Chinese-Number/commit/b44266291120ebe50351ca7f4e2217d56541d650) Thanks [@vampireneo](https://github.com/vampireneo)! - Fix output for special and very small numbers
+
+  - Numbers that JavaScript writes in scientific notation, such as `1e-7`, now convert correctly instead of including `undefined`
+  - `Infinity` and `-Infinity` now return `無限大` and `負無限大` instead of causing a stack overflow
+  - `NaN` now throws a `TypeError` instead of returning an empty string
+  - Include the MIT license file in the package
+
 ## 1.1.5
 
 ### Patch Changes
