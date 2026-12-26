@@ -69,8 +69,8 @@ const toChineseNumeral = (num: number): string => {
     throw new TypeError('Input must be a finite number')
   }
 
-  if (!Number.isFinite(num)) {
-    return '無限'
+  if (num === Infinity) {
+    return '無限大'
   }
 
   if (num < 0) {
